@@ -5,7 +5,7 @@ HexaDb is a triple based graph data store created on RocksDb storage. It can be 
 
 `$ docker-compose up`
 
-Creating your first document
+### Creating your first document
 
 `POST /api/store/app01`
 
@@ -42,11 +42,11 @@ Creating your first document
 ]
 ```
 
-Get a document by id
+### Get a document by id
 
 `GET /api/store/app01/sensor:1`
 
-Find a document by a top level property comparison
+### Find a document by a top level property comparison
 
 `POST /api/store/app01/query`
 
@@ -64,3 +64,77 @@ Find a document by a top level property comparison
     }
 }
 ```
+
+### Find a document by relationship query
+
+`POST /api/store/app01/query`
+
+```json
+{
+    "filter": {
+        "type": {
+            "op": "eq",
+            "value": "sensor"
+        },
+        "outgoing": [
+            {
+                "path": "marker",
+                "target": {
+                    "filter": {
+                        "green": {
+                            "op": "gt",
+                            "value": 9
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
+```
+
+### Find a document by nesting level
+
+`POST /api/store/app01/query`
+
+```json
+{
+    "filter": {
+        "type": {
+            "op": "eq",
+            "value": "sensor"
+        },
+        "outgoing": [
+            {
+                "path": "*",
+                "level" : 2,
+                "target": {
+                    "filter": {
+                        "green": {
+                            "op": "gt",
+                            "value": 9
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}
+```
+
+### Update a document
+
+`PATCH /api/store/app01/json`
+
+```json
+{
+    "id": "sensor:0",
+    "name": "Another name",
+    "marker": {
+        "status": null,
+        "red": 1.0
+    }
+}
+```
+
+
