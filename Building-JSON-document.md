@@ -1,0 +1,139 @@
+```json
+[
+    {
+        "id": "pBAWGlZr",
+        "description": "r:building:0:room:0:sensor:0",
+        "type": "sensor",
+        "name": "sensor 0",
+        "tag": "lucid_noyce",
+        "firmware": "1.1",
+        "temperature": 72.68,
+        "humidity": 94.86,
+        "pressure": 996.32,
+        "marker": {
+            "status": "running",
+            "red": 3.77,
+            "blue": 5.05,
+            "green": 9.2,
+            "location": {
+                "lat": 47.60212,
+                "long": 122.32719
+            }
+        }
+    },
+    {
+        "id": "JHkB4UVJ",
+        "description": "r:building:0:room:0:sensor:0:occupancy",
+        "type": "occupancy",
+        "name": "sensor 1",
+        "tag": "quirky_taussig",
+        "firmware": "1.2",
+        "occupancy": 5,
+        "lastMeeting": {
+            "number": 9,
+            "forMinutes": 36
+        },
+        "corner1": {
+            "temperature": 64.97,
+            "humidity": 99.14
+        },
+        "corner2": {
+            "temperature": 81.2,
+            "humidity": 98.64
+        }
+    },
+    {
+        "id": "HeDKfkYw",
+        "description": "r:building:0:room:0",
+        "type": "room",
+        "name": "Entity room 0",
+        "tag": "upbeat_engelbart",
+        "sensors": [
+            {
+                "id": "pBAWGlZr"
+            },
+            {
+                "id": "JHkB4UVJ"
+            }
+        ]
+    },
+    {
+        "id": "83ilcH3W",
+        "description": "r:building:0:room:1:sensor:0",
+        "type": "sensor",
+        "name": "sensor 2",
+        "tag": "cocky_johnson",
+        "firmware": "0.8",
+        "temperature": 69.41,
+        "humidity": 73.76,
+        "pressure": 904.81,
+        "marker": {
+            "status": "running",
+            "red": 6.02,
+            "blue": 3.8,
+            "green": 1.7,
+            "location": {
+                "lat": 47.6152,
+                "long": 122.37847
+            }
+        }
+    },
+    {
+        "id": "zHZgELDp",
+        "description": "r:building:0:room:1:sensor:0:occupancy",
+        "type": "occupancy",
+        "name": "sensor 3",
+        "tag": "objective_blackburn",
+        "firmware": "1.6",
+        "occupancy": 3,
+        "lastMeeting": {
+            "number": 8,
+            "forMinutes": 54
+        },
+        "corner1": {
+            "temperature": 74.7,
+            "humidity": 81.6
+        },
+        "corner2": {
+            "temperature": 73.4,
+            "humidity": 85.79
+        }
+    },
+    {
+        "id": "eTJkox6k",
+        "description": "r:building:0:room:1",
+        "type": "room",
+        "name": "Entity room 1",
+        "tag": "serene_beaver",
+        "sensors": [
+            {
+                "id": "83ilcH3W"
+            },
+            {
+                "id": "zHZgELDp"
+            }
+        ]
+    },
+    {
+        "id": "D00NuDS",
+        "description": "r:building:0",
+        "type": "building",
+        "name": "Entity building 0",
+        "tag": "adoring_carson",
+        "rooms": [
+            {
+                "id": "HeDKfkYw"
+            },
+            {
+                "id": "eTJkox6k"
+            }
+        ]
+    },
+    {
+        "id": "stats",
+        "building": 1,
+        "room": 2,
+        "sensor": 4
+    }
+]
+```
