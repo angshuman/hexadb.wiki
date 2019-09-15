@@ -96,4 +96,15 @@ This returns a single JSON document with the relationships inline
     "type": "room"
 }
 ```
+Note that this expands all relationships to level 3. To selectively expand relationships try the following query
+
+`GET /api/store/<appid>/eTJkox6k?level=3&expand=sensors`
+This will only inline the entities that have a `sensors` relationship with the entity.
+
+Expand can be comma separated. the `expand` query parameter supports multiple relationships separated by comma. 
+For example the below query will return multiple relationships
+
+`GET /api/store/<appid>/eTJkox6k?level=3&expand=sensors,marker,location`
+
+
 
